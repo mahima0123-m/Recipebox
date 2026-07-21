@@ -1,0 +1,181 @@
+#navlist{
+    list-style: none;
+}
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    overflow-x:none ;
+    background: #EEAECA;
+background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(158, 185, 229, 1) 88%, rgba(151, 186, 232, 1) 96%, rgba(148, 187, 233, 1) 100%);
+}
+.navcontainer{
+    width: 100vw;
+   /* background-color: rgb(9, 136, 136);*/
+   /* https://grabient.com/HQNhE4BpgFhBmaIDsJowIzOvC0BMArIUhvtKjBRgByQaw1TDwAMr0NM+QA?angle=45 */
+
+    background: linear-gradient(90deg,#5D4037 0%, #8D6e63 100%);
+    min-height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+.contentbox{
+    width: 70%;
+    margin: auto;
+    background-color: white;
+    flex-direction: column;
+    gap: 100px;
+    padding: 3rem;
+    box-shadow: 0px 0px 30px black;
+}
+nav{
+    width: 100%;
+    overflow-x: none;
+   
+}
+#navlist{
+    width: 100%;
+    padding: 15px;
+    /*margin-left:15px ;
+    margin-right: 15px;*/
+    list-style: none;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#navlogo{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #FFD700;
+}
+a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+#navitems
+   a:hover{
+    color: #FFD54F;
+    
+   }
+#navitems{
+    display: flex;
+    gap: 50px;
+    padding-right: 30px;
+}
+
+.footerbox{
+     /* https://grabient.com/HQNhE4BpgFhBmaIDsJowIzOvC0BMArIUhvtKjBRgByQaw1TDwAMr0NM+QA?angle=45 */
+
+
+background: linear-gradient(90deg,#5D4037 0%, #8D6e63 100%);
+width: 100%;
+text-align: center;
+min-height: 40px;
+}
+.footerbox p{
+    color: azure;
+    font-size: 2rem;
+}
+.contentbox{
+    width: 70%;
+    margin: auto;
+    /*border: 1px solid black;*/
+    background-color: white;
+    flex-direction: column;
+    gap: 100px;
+    padding: 3rem;
+    box-shadow: 0px 0px 30px black;
+
+}
+section{
+    margin-bottom: 60px;
+}
+.item{
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px
+    rgba(0,0,0, .15);
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+.rightbox{
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s linear 0s;
+    box-shadow: 1px 1px 10px black;
+    border-radius: 20px;
+    width: 40%;
+}
+.rightbox img{
+    height: 320px;
+    width: 320px;
+    border-radius: 15px;
+    object-fit: cover;
+
+}
+
+.rightbox:hover{
+    transform: scale(1.1);
+}
+.leftbox{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 60%;
+}
+.leftbox h2{
+    font-size:35px;
+    font-weight: bold;
+ 
+.leftbox h2{
+    font-size: 23px;
+}
+
+}
+
+.ingbox
+.recipebox{
+    font-size: 22px;
+    line-height: 1.9;
+
+}
+
+.rightbox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(73, 72, 72, 0.801);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3sec linear 0s;
+}
+.rightbox:hover .overlay{
+    opacity: 1;
+}
+.rightbox .overlay span{
+    
+    font-size: 1.2rem;
+    background-color: #e29260;
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+}
